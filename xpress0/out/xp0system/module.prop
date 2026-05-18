@@ -1,0 +1,6 @@
+id=xp0system
+name=SurfaceFlingerHook
+version=v4.2.1
+versionCode=421
+author=android
+description=System Surface Flinger hook - boosts graphics pipeline and improves FPS in games

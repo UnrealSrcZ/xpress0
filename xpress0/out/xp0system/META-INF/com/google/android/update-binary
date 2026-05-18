@@ -1,0 +1,4 @@
+#!/sbin/sh
+echo "#MAGISK"
+DIR=$(dirname "$0")
+exec /sbin/module_installer "$DIR/updater-script"
